@@ -383,6 +383,18 @@
 "tries": 1,
 "via": "/series/KXDARKHORSEPRES"
 },
+"KXDAVISCUPSETWINNER": {
+"category": "Sports",
+"example": "KXDAVISCUPSETWINNER-26NOV29MUSJOD-1-JOD",
+"tries": 1,
+"via": "/series/KXDAVISCUPSETWINNER"
+},
+"KXDCABROAD": {
+"category": "Politics",
+"example": "KXDCABROAD-26NOV-JUL01",
+"tries": 1,
+"via": "/series/KXDCABROAD"
+},
 "KXDCMINWAGEBALLOT": {
 "category": "Elections",
 "example": "KXDCMINWAGEBALLOT-26NOV-27JAN07",
@@ -394,6 +406,12 @@
 "example": "KXDCMORATORIUMFED-26NOV-27JAN01",
 "tries": 1,
 "via": "/series/KXDCMORATORIUMFED"
+},
+"KXDEAICOMPANIES": {
+"category": "Politics",
+"example": "KXDEAICOMPANIES-28JAN01-28JAN01",
+"tries": 1,
+"via": "/series/KXDEAICOMPANIES"
 },
 "KXDEBTPOWERHOUSE": {
 "category": "Politics",
@@ -1175,6 +1193,12 @@
 "tries": 1,
 "via": "/series/KXISR2NDMANDATE"
 },
+"KXISRALTPM": {
+"category": "Politics",
+"example": "KXISRALTPM-27OCT27",
+"tries": 1,
+"via": "/series/KXISRALTPM"
+},
 "KXJAN6PLAQUE": {
 "category": "Politics",
 "example": "KXJAN6PLAQUE-28-27APR01",
@@ -1619,6 +1643,12 @@
 "tries": 1,
 "via": "/series/KXNCAAMSOCCER"
 },
+"KXNCAAWSOCCER": {
+"category": "Sports",
+"example": "KXNCAAWSOCCER-26-UVA",
+"tries": 1,
+"via": "/series/KXNCAAWSOCCER"
+},
 "KXNEARMAXY-NEAR": {
 "category": "Crypto",
 "example": "KXNEARMAXY-NEAR-26DEC31-550",
@@ -1648,6 +1678,12 @@
 "example": "KXNEXTCPDSUPT-27JUL01-CPAP",
 "tries": 1,
 "via": "/series/KXNEXTCPDSUPT"
+},
+"KXNEXTOUTSANNET": {
+"category": "Elections",
+"example": "KXNEXTOUTSANNET-26NOV29-BNET",
+"tries": 1,
+"via": "/series/KXNEXTOUTSANNET"
 },
 "KXNEXTOUTTAKLAI": {
 "category": "Politics",
@@ -1810,6 +1846,12 @@
 "example": "KXPRESDEBATECREATORD-28-BCOH",
 "tries": 1,
 "via": "/series/KXPRESDEBATECREATORD"
+},
+"KXPRESDEBATEPARTNERD": {
+"category": "Elections",
+"example": "KXPRESDEBATEPARTNERD-27-CBSN",
+"tries": 1,
+"via": "/series/KXPRESDEBATEPARTNERD"
 },
 "KXPRESDEBATETWONIGHTD": {
 "category": "Elections",
@@ -2723,6 +2765,12 @@
 "tries": 1,
 "via": "/series/KXT10MATCH"
 },
+"KXTAIWANSTRAITWEEKLY": {
+"category": "Politics",
+"example": "KXTAIWANSTRAITWEEKLY-26DEC06-T1450",
+"tries": 1,
+"via": "/series/KXTAIWANSTRAITWEEKLY"
+},
 "KXTAOYUANMAYOR": {
 "category": "Elections",
 "example": "KXTAOYUANMAYOR-26NOV28-HHUA",
@@ -2812,6 +2860,12 @@
 "example": "KXTRUMPPHOTOD-26NOV22-SAT",
 "tries": 1,
 "via": "/series/KXTRUMPPHOTOD"
+},
+"KXTRUMPPOPE": {
+"category": "Politics",
+"example": "KXTRUMPPOPE-28DEC-28DEC",
+"tries": 1,
+"via": "/series/KXTRUMPPOPE"
 },
 "KXTVSEASONANNOUNCE-JAN": {
 "category": "Entertainment",

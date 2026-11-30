@@ -1,118 +1,683 @@
 {
  "rule": "count_x_price",
- "weighted_error": 9.101985515879252e-07,
- "markets_checked": 21,
- "checked_at": "2026-11-29T17:58:13.978881+00:00",
+ "weighted_error": 1.0599502983445648e-07,
+ "markets_checked": 134,
+ "checked_at": "2026-11-30T22:42:55.660265+00:00",
  "all_rules": {
-  "count_x_price": 9.101985515879252e-07,
-  "count_x_price_x_contract_size": 2.2181018860495616,
-  "count_x_price_x_contract_size_x_multiplier": 1094.5520512844648
+  "count_x_price": 1.0599502983445648e-07,
+  "count_x_price_x_contract_size": 1.1689439519145532,
+  "count_x_price_x_contract_size_x_multiplier": 145.90261370029262
  },
  "per_market": {
+  "KXAAPLPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
   "KXAAVEPERP": {
-   "count_x_price": -9.423352956083875e-05,
-   "count_x_price_x_contract_size": -0.9900009423352956,
-   "count_x_price_x_contract_size_x_multiplier": -0.9900009423352956
+   "count_x_price": -6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.99,
+   "count_x_price_x_contract_size_x_multiplier": -0.99
+  },
+  "KXABBVPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXABTPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXACNPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
   "KXADAPERP": {
-   "count_x_price": -0.00017599647926835882,
-   "count_x_price_x_contract_size": -0.00017599647926835882,
-   "count_x_price_x_contract_size_x_multiplier": -0.00017599647926835882
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": 2.220446049250313e-16,
+   "count_x_price_x_contract_size_x_multiplier": 2.220446049250313e-16
   },
-  "KXBCHPERP": {
-   "count_x_price": -8.182695987457578e-08,
-   "count_x_price_x_contract_size": -0.9900000008182696,
-   "count_x_price_x_contract_size_x_multiplier": -0.9900000008182696
+  "KXADBEPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
-  "KXBNBPERP": {
-   "count_x_price": -1.4432899320127035e-15,
+  "KXADIPERP": {
+   "count_x_price": 1.1102230246251565e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXADPPERP": {
+   "count_x_price": 5.995204332975845e-15,
+   "count_x_price_x_contract_size": -0.9799999999999999,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999999
+  },
+  "KXALUMINUMPERP": {
+   "count_x_price": 2.220446049250313e-16,
    "count_x_price_x_contract_size": -0.999,
    "count_x_price_x_contract_size_x_multiplier": -0.999
   },
+  "KXAMATPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXAMDPERP": {
+   "count_x_price": 1.4654943925052066e-14,
+   "count_x_price_x_contract_size": -0.9799999999999998,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999998
+  },
+  "KXAMGNPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXAMZNPERP": {
+   "count_x_price": -2.098321516541546e-14,
+   "count_x_price_x_contract_size": -0.9800000000000004,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000004
+  },
+  "KXANETPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXANTPERP": {
+   "count_x_price": -5.440092820663267e-15,
+   "count_x_price_x_contract_size": -0.9800000000000001,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000001
+  },
+  "KXAPHPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXAPPPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXARMPERP": {
+   "count_x_price": 1.5543122344752192e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXASMLPERP": {
+   "count_x_price": -6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXAVGOPERP": {
+   "count_x_price": 9.769962616701378e-14,
+   "count_x_price_x_contract_size": -0.9799999999999981,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999981
+  },
+  "KXAXPPERP": {
+   "count_x_price": -3.3306690738754696e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBABAPERP": {
+   "count_x_price": 6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBACPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBAPERP": {
+   "count_x_price": -4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBCHPERP": {
+   "count_x_price": -1.7034316179831421e-09,
+   "count_x_price_x_contract_size": -0.9900000000170344,
+   "count_x_price_x_contract_size_x_multiplier": -0.9900000000170344
+  },
+  "KXBKNGPERP": {
+   "count_x_price": 6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBLKPERP": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXBNBPERP": {
+   "count_x_price": -7.771561172376096e-16,
+   "count_x_price_x_contract_size": -0.999,
+   "count_x_price_x_contract_size_x_multiplier": -0.999
+  },
+  "KXBRENTFUTURE": {
+   "count_x_price": -3.3306690738754696e-16,
+   "count_x_price_x_contract_size": -0.99,
+   "count_x_price_x_contract_size_x_multiplier": -0.99
+  },
+  "KXBRKBPERP": {
+   "count_x_price": 6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
   "KXBTCPERP": {
-   "count_x_price": -1.978029524618563e-07,
-   "count_x_price_x_contract_size": -0.9999000000197803,
-   "count_x_price_x_contract_size_x_multiplier": -0.9999000000197803
+   "count_x_price": -3.003496729103716e-08,
+   "count_x_price_x_contract_size": -0.9999000000030035,
+   "count_x_price_x_contract_size_x_multiplier": -0.9999000000030035
+  },
+  "KXCATPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCOPPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCOPPERPERP": {
+   "count_x_price": -6.661338147750939e-16,
+   "count_x_price_x_contract_size": -6.661338147750939e-16,
+   "count_x_price_x_contract_size_x_multiplier": -6.661338147750939e-16
+  },
+  "KXCOSTPERP": {
+   "count_x_price": -1.099120794378905e-14,
+   "count_x_price_x_contract_size": -0.9800000000000002,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000002
+  },
+  "KXCPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCRMPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCRWDPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCSCOPERP": {
+   "count_x_price": -3.3306690738754696e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXCVXPERP": {
+   "count_x_price": 7.993605777301127e-15,
+   "count_x_price_x_contract_size": -0.9799999999999999,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999999
+  },
+  "KXDELLPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXDEPERP": {
+   "count_x_price": -5.551115123125783e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXDHRPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXDISPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
   "KXDOGEPERP": {
-   "count_x_price": 6.227712523454443e-08,
-   "count_x_price_x_contract_size": 99.00000622771252,
-   "count_x_price_x_contract_size_x_multiplier": 99.00000622771252
+   "count_x_price": -7.771561172376096e-16,
+   "count_x_price_x_contract_size": 98.99999999999991,
+   "count_x_price_x_contract_size_x_multiplier": 98.99999999999991
   },
   "KXETHPERP": {
-   "count_x_price": -1.1709851932550919e-07,
-   "count_x_price_x_contract_size": -0.9990000001170986,
-   "count_x_price_x_contract_size_x_multiplier": -0.9990000001170986
+   "count_x_price": -4.4982917390967714e-10,
+   "count_x_price_x_contract_size": -0.9990000000004499,
+   "count_x_price_x_contract_size_x_multiplier": -0.9990000000004499
+  },
+  "KXETNPERP": {
+   "count_x_price": 1.5543122344752192e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXGEPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXGEVPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXGILDPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
   "KXGOLDPERP": {
-   "count_x_price": 1.1523193421680844e-07,
-   "count_x_price_x_contract_size": -0.9989999998847681,
-   "count_x_price_x_contract_size_x_multiplier": -0.9989999998847681
+   "count_x_price": -1.645391185522982e-07,
+   "count_x_price_x_contract_size": -0.9990000001645392,
+   "count_x_price_x_contract_size_x_multiplier": -0.9990000001645392
+  },
+  "KXGOOGLPERP": {
+   "count_x_price": 1.3988810110276972e-14,
+   "count_x_price_x_contract_size": -0.9799999999999998,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999998
+  },
+  "KXGSPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXHDPERP": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXHHGASFUTURE": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.9,
+   "count_x_price_x_contract_size_x_multiplier": -0.9
   },
   "KXHYPEPERP": {
+   "count_x_price": -4.6629367034256575e-15,
+   "count_x_price_x_contract_size": -0.9000000000000005,
+   "count_x_price_x_contract_size_x_multiplier": -0.9000000000000005
+  },
+  "KXIBMPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXINTCPERP": {
+   "count_x_price": 5.5289106626332796e-14,
+   "count_x_price_x_contract_size": -0.9799999999999989,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999989
+  },
+  "KXISRGPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXJNJPERP": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXJPMPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXKLACPERP": {
+   "count_x_price": 8.881784197001252e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXKOPERP": {
+   "count_x_price": -5.551115123125783e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXKSHIBPERP": {
+   "count_x_price": 3.5086913541704234e-05,
+   "count_x_price_x_contract_size": 999.0350869135416,
+   "count_x_price_x_contract_size_x_multiplier": 1000034.0869135417
+  },
+  "KXLINKPERP": {
+   "count_x_price": 8.881784197001252e-16,
+   "count_x_price_x_contract_size": 8.881784197001252e-16,
+   "count_x_price_x_contract_size_x_multiplier": 8.881784197001252e-16
+  },
+  "KXLINPERP": {
+   "count_x_price": -3.3306690738754696e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXLLYPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXLMTPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXLRCXPERP": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXLTCPERP": {
    "count_x_price": 4.440892098500626e-16,
    "count_x_price_x_contract_size": -0.8999999999999999,
    "count_x_price_x_contract_size_x_multiplier": -0.8999999999999999
   },
-  "KXKSHIBPERP": {
-   "count_x_price": -9.992007221626409e-16,
-   "count_x_price_x_contract_size": 998.999999999999,
-   "count_x_price_x_contract_size_x_multiplier": 999998.9999999991
+  "KXMAPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
-  "KXLINKPERP": {
-   "count_x_price": 1.2007229305277534e-05,
-   "count_x_price_x_contract_size": 1.2007229305277534e-05,
-   "count_x_price_x_contract_size_x_multiplier": 1.2007229305277534e-05
+  "KXMARPERP": {
+   "count_x_price": 1.7763568394002505e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
-  "KXLTCPERP": {
+  "KXMCDPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXMETAPERP": {
+   "count_x_price": -7.327471962526033e-15,
+   "count_x_price_x_contract_size": -0.9800000000000002,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000002
+  },
+  "KXMRKPERP": {
+   "count_x_price": -4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXMRVLPERP": {
+   "count_x_price": -3.885780586188048e-15,
+   "count_x_price_x_contract_size": -0.9800000000000001,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000001
+  },
+  "KXMSFTPERP": {
+   "count_x_price": 6.439293542825908e-15,
+   "count_x_price_x_contract_size": -0.9799999999999999,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999999
+  },
+  "KXMSPERP": {
+   "count_x_price": -1.1102230246251565e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXMUPERP": {
+   "count_x_price": 2.6645352591003757e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXNEARPERP": {
+   "count_x_price": 3.92731455653994e-05,
+   "count_x_price_x_contract_size": 3.92731455653994e-05,
+   "count_x_price_x_contract_size_x_multiplier": 3.92731455653994e-05
+  },
+  "KXNEEPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXNEMPERP": {
+   "count_x_price": -5.551115123125783e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXNFLXPERP": {
+   "count_x_price": -3.774758283725532e-15,
+   "count_x_price_x_contract_size": -0.9800000000000001,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000001
+  },
+  "KXNVDAPERP": {
+   "count_x_price": -3.042011087472929e-14,
+   "count_x_price_x_contract_size": -0.9800000000000006,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000006
+  },
+  "KXORCLPERP": {
+   "count_x_price": 1.0436096431476471e-14,
+   "count_x_price_x_contract_size": -0.9799999999999998,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999998
+  },
+  "KXPALLADIUMPERP": {
+   "count_x_price": 1.9984014443252818e-15,
+   "count_x_price_x_contract_size": -0.999,
+   "count_x_price_x_contract_size_x_multiplier": -0.999
+  },
+  "KXPANWPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXPEPPERP": {
+   "count_x_price": -1.1102230246251565e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXPFEPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXPGPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXPLATINUMPERP": {
+   "count_x_price": -2.4424906541753444e-15,
+   "count_x_price_x_contract_size": -0.999,
+   "count_x_price_x_contract_size_x_multiplier": -0.999
+  },
+  "KXPLDPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXPLTRPERP": {
+   "count_x_price": 2.7533531010703882e-14,
+   "count_x_price_x_contract_size": -0.9799999999999994,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999994
+  },
+  "KXPMPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXQCOMPERP": {
+   "count_x_price": -1.3322676295501878e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXQQQPERP": {
+   "count_x_price": -2.19824158875781e-14,
+   "count_x_price_x_contract_size": -0.9800000000000004,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000004
+  },
+  "KXRTXPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXSBUXPERP": {
+   "count_x_price": -7.771561172376096e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXSCHWPERP": {
+   "count_x_price": -3.3306690738754696e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXSHOPPERP": {
+   "count_x_price": 6.661338147750939e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXSILVERPERP": {
+   "count_x_price": 1.835330928123824e-06,
+   "count_x_price_x_contract_size": -0.8999998164669072,
+   "count_x_price_x_contract_size_x_multiplier": -0.8999998164669072
+  },
+  "KXSKHYPERP": {
+   "count_x_price": -5.88418203051333e-15,
+   "count_x_price_x_contract_size": -0.9800000000000001,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000001
+  },
+  "KXSNDKPERP": {
+   "count_x_price": -1.199040866595169e-14,
+   "count_x_price_x_contract_size": -0.9800000000000002,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000002
+  },
+  "KXSOLPERP": {
+   "count_x_price": 3.3306690738754696e-15,
+   "count_x_price_x_contract_size": -0.8999999999999997,
+   "count_x_price_x_contract_size_x_multiplier": -0.8999999999999997
+  },
+  "KXSPCXPERP": {
+   "count_x_price": 1.554312234475219e-14,
+   "count_x_price_x_contract_size": -0.9799999999999996,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999996
+  },
+  "KXSPYPERP": {
+   "count_x_price": -1.0103029524088925e-14,
+   "count_x_price_x_contract_size": -0.9800000000000002,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000002
+  },
+  "KXSTXPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXSUIPERP": {
+   "count_x_price": 6.661338147750939e-16,
+   "count_x_price_x_contract_size": 9.000000000000007,
+   "count_x_price_x_contract_size_x_multiplier": 9.000000000000007
+  },
+  "KXTJXPERP": {
+   "count_x_price": -8.881784197001252e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXTMOPERP": {
+   "count_x_price": -2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXTMUSPERP": {
+   "count_x_price": -1.3322676295501878e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXTSLAPERP": {
+   "count_x_price": 7.149836278586008e-14,
+   "count_x_price_x_contract_size": -0.9799999999999985,
+   "count_x_price_x_contract_size_x_multiplier": -0.9799999999999985
+  },
+  "KXTSMPERP": {
+   "count_x_price": -4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXTXNPERP": {
+   "count_x_price": -7.771561172376096e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXUBERPERP": {
+   "count_x_price": -8.881784197001252e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXUNHPERP": {
+   "count_x_price": 4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXUNIPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": 2.220446049250313e-16,
+   "count_x_price_x_contract_size_x_multiplier": 2.220446049250313e-16
+  },
+  "KXUNPPERP": {
+   "count_x_price": 0.0,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXUS2000PERP": {
+   "count_x_price": -1.587618925213974e-14,
+   "count_x_price_x_contract_size": -0.999,
+   "count_x_price_x_contract_size_x_multiplier": -0.999
+  },
+  "KXUS500PERP": {
+   "count_x_price": 5.995204332975845e-15,
+   "count_x_price_x_contract_size": -0.999,
+   "count_x_price_x_contract_size_x_multiplier": -0.999
+  },
+  "KXUSTECH100PERP": {
+   "count_x_price": 2.3092638912203256e-14,
+   "count_x_price_x_contract_size": -0.9999,
+   "count_x_price_x_contract_size_x_multiplier": -0.9999
+  },
+  "KXVPERP": {
+   "count_x_price": 1.3322676295501878e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXVVVPERP": {
    "count_x_price": 0.0,
    "count_x_price_x_contract_size": -0.9,
    "count_x_price_x_contract_size_x_multiplier": -0.9
   },
-  "KXNEARPERP": {
-   "count_x_price": 4.5691366128197686e-05,
-   "count_x_price_x_contract_size": 4.5691366128197686e-05,
-   "count_x_price_x_contract_size_x_multiplier": 4.5691366128197686e-05
+  "KXVZPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
-  "KXSILVERPERP": {
-   "count_x_price": -4.614037224515144e-07,
-   "count_x_price_x_contract_size": -0.9000000461403722,
-   "count_x_price_x_contract_size_x_multiplier": -0.9000000461403722
+  "KXWDCPERP": {
+   "count_x_price": -4.440892098500626e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
-  "KXSOLPERP": {
-   "count_x_price": 2.7408981750909334e-09,
-   "count_x_price_x_contract_size": -0.8999999997259102,
-   "count_x_price_x_contract_size_x_multiplier": -0.8999999997259102
+  "KXWELLPERP": {
+   "count_x_price": -1.7763568394002505e-14,
+   "count_x_price_x_contract_size": -0.9800000000000003,
+   "count_x_price_x_contract_size_x_multiplier": -0.9800000000000003
   },
-  "KXSUIPERP": {
-   "count_x_price": -4.2474723205954135e-05,
-   "count_x_price_x_contract_size": 8.999575252767942,
-   "count_x_price_x_contract_size_x_multiplier": 8.999575252767942
-  },
-  "KXUNIPERP": {
-   "count_x_price": -2.220446049250313e-16,
-   "count_x_price_x_contract_size": -2.220446049250313e-16,
-   "count_x_price_x_contract_size_x_multiplier": -2.220446049250313e-16
-  },
-  "KXVVVPERP": {
-   "count_x_price": -5.755220444547682e-05,
-   "count_x_price_x_contract_size": -0.9000057552204446,
-   "count_x_price_x_contract_size_x_multiplier": -0.9000057552204446
+  "KXWFCPERP": {
+   "count_x_price": 2.220446049250313e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
   "KXWLDPERP": {
-   "count_x_price": 0.0,
-   "count_x_price_x_contract_size": 0.0,
-   "count_x_price_x_contract_size_x_multiplier": 0.0
+   "count_x_price": 0.00019315330942681896,
+   "count_x_price_x_contract_size": 0.00019315330942681896,
+   "count_x_price_x_contract_size_x_multiplier": 0.00019315330942681896
+  },
+  "KXWMTPERP": {
+   "count_x_price": -5.551115123125783e-16,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
+  },
+  "KXWTIFUTURE": {
+   "count_x_price": 1.5543122344752192e-15,
+   "count_x_price_x_contract_size": -0.99,
+   "count_x_price_x_contract_size_x_multiplier": -0.99
+  },
+  "KXXOMPERP": {
+   "count_x_price": 2.4424906541753444e-15,
+   "count_x_price_x_contract_size": -0.98,
+   "count_x_price_x_contract_size_x_multiplier": -0.98
   },
   "KXXRPPERP": {
-   "count_x_price": -7.3508715040526695e-06,
-   "count_x_price_x_contract_size": -7.3508715040526695e-06,
-   "count_x_price_x_contract_size_x_multiplier": -7.3508715040526695e-06
+   "count_x_price": 3.10679785697765e-06,
+   "count_x_price_x_contract_size": 3.10679785697765e-06,
+   "count_x_price_x_contract_size_x_multiplier": 3.10679785697765e-06
   },
   "KXZECPERP": {
-   "count_x_price": 1.0856522809632452e-05,
-   "count_x_price_x_contract_size": -0.9899998914347719,
-   "count_x_price_x_contract_size_x_multiplier": -0.9899998914347719
+   "count_x_price": 4.193776873773203e-06,
+   "count_x_price_x_contract_size": -0.9899999580622313,
+   "count_x_price_x_contract_size_x_multiplier": -0.9899999580622313
   }
  }
 }
