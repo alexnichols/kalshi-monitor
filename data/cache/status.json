@@ -1,39 +1,41 @@
 {
- "complete": true,
+ "complete": false,
  "missing_days": {
-  "events": 0,
+  "events": 1,
   "perps": 0,
   "hyperliquid": 0
  },
  "first": "2025-01-01",
- "last": "2026-12-07",
- "stopped_early": false,
+ "last": "2026-12-09",
+ "stopped_early": true,
  "progress_made": true,
  "run": {
-  "started": "2026-12-08T21:27:54+00:00",
-  "finished": "2026-12-08T21:54:09+00:00",
-  "minutes": 26.2,
+  "started": "2026-12-10T00:12:46+00:00",
+  "finished": "2026-12-10T00:53:39+00:00",
+  "minutes": 40.9,
   "rps": 4.0,
   "workers": 3,
-  "requests": 1373,
-  "pages": 1347,
+  "requests": 2716,
+  "pages": 2664,
   "http_429": 0,
   "http_5xx": 0,
   "network_errors": 0,
-  "pages_per_s": 0.86,
+  "pages_per_s": 1.09,
   "progress": {
    "events_days": 1,
-   "perps_days": 1,
-   "hyperliquid_days": 1
+   "perps_days": 2,
+   "hyperliquid_days": 2
   },
   "progress_made": true,
-  "not_yet_published": [],
+  "not_yet_published": [
+   "2026-12-09"
+  ],
   "remaining_days": {
-   "events": 0,
+   "events": 1,
    "perps": 0,
    "hyperliquid": 0
   },
-  "stopped_early": false,
+  "stopped_early": true,
   "errors": [],
   "error_count": 0,
   "unresolved_series": {}
