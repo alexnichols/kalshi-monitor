@@ -8,25 +8,25 @@
  "first": "2025-01-01",
  "last": "2026-12-11",
  "stopped_early": true,
- "progress_made": true,
+ "progress_made": false,
  "run": {
-  "started": "2026-12-12T02:36:21+00:00",
-  "finished": "2026-12-12T03:04:08+00:00",
-  "minutes": 27.8,
+  "started": "2026-12-12T03:04:27+00:00",
+  "finished": "2026-12-12T03:07:47+00:00",
+  "minutes": 3.3,
   "rps": 4.0,
   "workers": 3,
-  "requests": 1743,
-  "pages": 1660,
+  "requests": 785,
+  "pages": 782,
   "http_429": 0,
   "http_5xx": 0,
   "network_errors": 0,
-  "pages_per_s": 1.0,
+  "pages_per_s": 3.91,
   "progress": {
-   "events_days": 1,
-   "perps_days": 1,
-   "hyperliquid_days": 1
+   "events_days": 0,
+   "perps_days": 0,
+   "hyperliquid_days": 0
   },
-  "progress_made": true,
+  "progress_made": false,
   "not_yet_published": [
    "2026-12-11"
   ],
