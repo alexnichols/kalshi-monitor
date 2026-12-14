@@ -6,29 +6,29 @@
   "hyperliquid": 0
  },
  "first": "2025-01-01",
- "last": "2026-12-12",
+ "last": "2026-12-13",
  "stopped_early": true,
- "progress_made": false,
+ "progress_made": true,
  "run": {
-  "started": "2026-12-13T01:41:39+00:00",
-  "finished": "2026-12-13T01:42:46+00:00",
-  "minutes": 1.1,
+  "started": "2026-12-14T01:06:31+00:00",
+  "finished": "2026-12-14T01:29:30+00:00",
+  "minutes": 23.0,
   "rps": 4.0,
   "workers": 3,
-  "requests": 246,
-  "pages": 243,
+  "requests": 600,
+  "pages": 552,
   "http_429": 0,
   "http_5xx": 0,
   "network_errors": 0,
-  "pages_per_s": 3.66,
+  "pages_per_s": 0.4,
   "progress": {
-   "events_days": 0,
-   "perps_days": 0,
-   "hyperliquid_days": 0
+   "events_days": 1,
+   "perps_days": 1,
+   "hyperliquid_days": 1
   },
-  "progress_made": false,
+  "progress_made": true,
   "not_yet_published": [
-   "2026-12-12"
+   "2026-12-13"
   ],
   "remaining_days": {
    "events": 1,
