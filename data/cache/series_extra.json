@@ -17,6 +17,12 @@
 "tries": 1,
 "via": "/series/KX450SX"
 },
+"KX7SPRINGSCLOSE": {
+"category": "Climate and Weather",
+"example": "KX7SPRINGSCLOSE-27-22MAR27",
+"tries": 1,
+"via": "/series/KX7SPRINGSCLOSE"
+},
 "KXAAPLIPHONEREV": {
 "category": "Companies",
 "example": "KXAAPLIPHONEREV-27Q1-92000M",
@@ -34,6 +40,12 @@
 "example": "KXABAAPPEAL-28-28JAN01",
 "tries": 1,
 "via": "/series/KXABAAPPEAL"
+},
+"KXABBVREV": {
+"category": "Financials",
+"example": "KXABBVREV-27FY-72B",
+"tries": 1,
+"via": "/series/KXABBVREV"
 },
 "KXACAOE": {
 "category": "Politics",
@@ -989,6 +1001,12 @@
 "tries": 1,
 "via": "/series/KXCHINACARBAN"
 },
+"KXCHINACHIPRETAL": {
+"category": "Politics",
+"example": "KXCHINACHIPRETAL-28JAN01-27FEB01",
+"tries": 1,
+"via": "/series/KXCHINACHIPRETAL"
+},
 "KXCHINATARIFFCUT": {
 "category": "Politics",
 "example": "KXCHINATARIFFCUT-27-01JAN27",
@@ -1294,6 +1312,12 @@
 "example": "KXCYPRUSSCHENGENJOIN-29JAN01-28JAN01",
 "tries": 1,
 "via": "/series/KXCYPRUSSCHENGENJOIN"
+},
+"KXCZECHPRES": {
+"category": "Elections",
+"example": "KXCZECHPRES-28FEB05-MZEM",
+"tries": 1,
+"via": "/series/KXCZECHPRES"
 },
 "KXDALLASMAYOR": {
 "category": "Elections",
@@ -2207,6 +2231,12 @@
 "tries": 1,
 "via": "/series/KXFORTWORTHMAYOR"
 },
+"KXFRANCEBUDGETRULE": {
+"category": "Politics",
+"example": "KXFRANCEBUDGETRULE-28JAN01-27FEB01",
+"tries": 1,
+"via": "/series/KXFRANCEBUDGETRULE"
+},
 "KXFRANCEPRESMOVE": {
 "category": "Politics",
 "example": "KXFRANCEPRESMOVE-27FEB08-27JAN15",
@@ -2596,6 +2626,12 @@
 "example": "KXGOVFALLBEL-27-JAN",
 "tries": 1,
 "via": "/series/KXGOVFALLBEL"
+},
+"KXGOVFALLSWE": {
+"category": "Politics",
+"example": "KXGOVFALLSWE-28-JAN28",
+"tries": 1,
+"via": "/series/KXGOVFALLSWE"
 },
 "KXGOVFORMBEL": {
 "category": "Politics",
@@ -3497,6 +3533,12 @@
 "tries": 1,
 "via": "/series/KXKILLINGTONCLOSE"
 },
+"KXKILLINGTONSNOW": {
+"category": "Climate and Weather",
+"example": "KXKILLINGTONSNOW-01APR27-GT140",
+"tries": 1,
+"via": "/series/KXKILLINGTONSNOW"
+},
 "KXKIMI": {
 "category": "Science and Technology",
 "example": "KXKIMI-KIMI32-27JAN15",
@@ -3688,6 +3730,12 @@
 "example": "KXLMPTOTAL-26DEC152130NAYGSV-10",
 "tries": 1,
 "via": "/series/KXLMPTOTAL"
+},
+"KXLMTREV": {
+"category": "Financials",
+"example": "KXLMTREV-26Q4-22875M",
+"tries": 1,
+"via": "/series/KXLMTREV"
 },
 "KXLOCALELECTION": {
 "category": "Elections",
@@ -4079,6 +4127,12 @@
 "tries": 1,
 "via": "/series/KXMEXMINWAGEFRONT"
 },
+"KXMEXPHONEREG": {
+"category": "Politics",
+"example": "KXMEXPHONEREG-JAN27-AL116",
+"tries": 1,
+"via": "/series/KXMEXPHONEREG"
+},
 "KXMEXREMITM": {
 "category": "Economics",
 "example": "KXMEXREMITM-27JAN04-T5.6",
@@ -4456,6 +4510,12 @@
 "example": "KXNBAPTSCOMBINED-26DEC11SASBOS-JTATUM0VWEMBANYAMA1-65",
 "tries": 1,
 "via": "/series/KXNBAPTSCOMBINED"
+},
+"KXNBAPTSDAYLEADER": {
+"category": "Sports",
+"example": "KXNBAPTSDAYLEADER-26DEC25-OKCSGILGEOUSALEXANDER2",
+"tries": 1,
+"via": "/series/KXNBAPTSDAYLEADER"
 },
 "KXNBATOPDRAFT": {
 "category": "Sports",
@@ -5303,6 +5363,12 @@
 "tries": 1,
 "via": "/series/KXORCLEPS"
 },
+"KXORCLOCIREV": {
+"category": "Companies",
+"example": "KXORCLOCIREV-27Q3-11750M",
+"tries": 1,
+"via": "/series/KXORCLOCIREV"
+},
 "KXORCLREV": {
 "category": "Financials",
 "example": "KXORCLREV-27Q2-21680M",
@@ -5434,6 +5500,12 @@
 "example": "KXPHILIPPINESVP-28MAY08-ACAY",
 "tries": 1,
 "via": "/series/KXPHILIPPINESVP"
+},
+"KXPHUNEMP": {
+"category": "Economics",
+"example": "KXPHUNEMP-27JAN05-T5.2",
+"tries": 1,
+"via": "/series/KXPHUNEMP"
 },
 "KXPIKERJENNINGSDISMISS": {
 "category": "Politics",
@@ -6995,6 +7067,12 @@
 "tries": 1,
 "via": "/markets/KXSOSRACE-MS-27-D -> /events/KXSOSRACE-MS-27"
 },
+"KXSOVBQUAL": {
+"category": "Sports",
+"example": "KXSOVBQUAL-28W-RUS",
+"tries": 1,
+"via": "/series/KXSOVBQUAL"
+},
 "KXSPACEACADEMY": {
 "category": "Politics",
 "example": "KXSPACEACADEMY-27-FL",
@@ -7217,6 +7295,12 @@
 "tries": 1,
 "via": "/series/KXTIMECEO"
 },
+"KXTJXREV": {
+"category": "Financials",
+"example": "KXTJXREV-27Q4-18580M",
+"tries": 1,
+"via": "/series/KXTJXREV"
+},
 "KXTMM": {
 "category": "Financials",
 "example": "KXTMM-26NOV30SALES-T825000",
@@ -7426,6 +7510,12 @@
 "example": "KXTSLAENERGYREV-26Q4-2700M",
 "tries": 1,
 "via": "/series/KXTSLAENERGYREV"
+},
+"KXTSLAREV": {
+"category": "Financials",
+"example": "KXTSLAREV-26Q4-27600M",
+"tries": 1,
+"via": "/series/KXTSLAREV"
 },
 "KXTVSEASONANNOUNCE-JAN": {
 "category": "Entertainment",
