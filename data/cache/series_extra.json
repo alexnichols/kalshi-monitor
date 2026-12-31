@@ -35,6 +35,12 @@
 "tries": 1,
 "via": "/series/KX7SPRINGSCLOSE"
 },
+"KXAAPLEARN": {
+"category": "Companies",
+"example": "KXAAPLEARN-Q12027-29JAN27",
+"tries": 1,
+"via": "/series/KXAAPLEARN"
+},
 "KXAAPLIPHONEREV": {
 "category": "Companies",
 "example": "KXAAPLIPHONEREV-27Q1-92000M",
@@ -58,6 +64,12 @@
 "example": "KXABBVREV-27FY-72B",
 "tries": 1,
 "via": "/series/KXABBVREV"
+},
+"KXABNBEARN": {
+"category": "Companies",
+"example": "KXABNBEARN-Q42026-19FEB27",
+"tries": 1,
+"via": "/series/KXABNBEARN"
 },
 "KXACAOE": {
 "category": "Politics",
@@ -239,6 +251,18 @@
 "tries": 1,
 "via": "/series/KXAMATREV"
 },
+"KXAMCON": {
+"category": "Economics",
+"example": "KXAMCON-27JAN29-T1020",
+"tries": 1,
+"via": "/series/KXAMCON"
+},
+"KXAMCPI": {
+"category": "Economics",
+"example": "KXAMCPI-27JAN11-T4.1",
+"tries": 1,
+"via": "/series/KXAMCPI"
+},
 "KXAMDDCREV": {
 "category": "Companies",
 "example": "KXAMDDCREV-26Q4-12600M",
@@ -257,11 +281,23 @@
 "tries": 1,
 "via": "/series/KXAMDREV"
 },
+"KXAMGDP": {
+"category": "Economics",
+"example": "KXAMGDP-27FEB22-T4.0",
+"tries": 1,
+"via": "/series/KXAMGDP"
+},
 "KXAMGNREV": {
 "category": "Financials",
 "example": "KXAMGNREV-26Q4-10500M",
 "tries": 1,
 "via": "/series/KXAMGNREV"
+},
+"KXAMIPYOY": {
+"category": "Economics",
+"example": "KXAMIPYOY-27JAN29-T-30",
+"tries": 1,
+"via": "/series/KXAMIPYOY"
 },
 "KXAMZNCCD": {
 "category": "Financials",
@@ -665,6 +701,12 @@
 "tries": 1,
 "via": "/series/KXBIDENNYT1"
 },
+"KXBIGBEARCLOSE": {
+"category": "Climate and Weather",
+"example": "KXBIGBEARCLOSE-27-29MAR27",
+"tries": 1,
+"via": "/series/KXBIGBEARCLOSE"
+},
 "KXBIGGESTQUAKEY": {
 "category": "Climate and Weather",
 "example": "KXBIGGESTQUAKEY-2027-7.0",
@@ -731,11 +773,23 @@
 "tries": 1,
 "via": "/series/KXBOSPORUSWEEKLY"
 },
+"KXBOSSNOWWIN": {
+"category": "Climate and Weather",
+"example": "KXBOSSNOWWIN-01JAN27-31MAR27-40",
+"tries": 1,
+"via": "/series/KXBOSSNOWWIN"
+},
 "KXBOUGAINVILLESELF": {
 "category": "Politics",
 "example": "KXBOUGAINVILLESELF-26DEC-28JAN01",
 "tries": 1,
 "via": "/series/KXBOUGAINVILLESELF"
+},
+"KXBR301FINAL": {
+"category": "Politics",
+"example": "KXBR301FINAL-26DEC-27APR01",
+"tries": 1,
+"via": "/series/KXBR301FINAL"
 },
 "KXBRAZILREELECT": {
 "category": "Politics",
@@ -1001,17 +1055,35 @@
 "tries": 1,
 "via": "/series/KXCAZEVTSLAY"
 },
+"KXCBDARMENIA": {
+"category": "Economics",
+"example": "KXCBDARMENIA-27FEB02-C25P",
+"tries": 1,
+"via": "/series/KXCBDARMENIA"
+},
 "KXCBDMALAYSIA": {
 "category": "Economics",
 "example": "KXCBDMALAYSIA-27JAN21-C25P",
 "tries": 1,
 "via": "/series/KXCBDMALAYSIA"
 },
+"KXCBDNIGERIA": {
+"category": "Economics",
+"example": "KXCBDNIGERIA-27FEB23-C50P",
+"tries": 1,
+"via": "/series/KXCBDNIGERIA"
+},
 "KXCBODIR": {
 "category": "Politics",
 "example": "KXCBODIR-28JAN01-WEDE",
 "tries": 1,
 "via": "/series/KXCBODIR"
+},
+"KXCBRLEARN": {
+"category": "Companies",
+"example": "KXCBRLEARN-Q22027-19MAR27",
+"tries": 1,
+"via": "/series/KXCBRLEARN"
 },
 "KXCCAPR": {
 "category": "Politics",
@@ -1175,6 +1247,12 @@
 "tries": 1,
 "via": "/series/KXCHISHUTDOWN"
 },
+"KXCHISNOWWIN": {
+"category": "Climate and Weather",
+"example": "KXCHISNOWWIN-01JAN27-31MAR27-50",
+"tries": 1,
+"via": "/series/KXCHISNOWWIN"
+},
 "KXCHOANNOUNCEOUT": {
 "category": "Politics",
 "example": "KXCHOANNOUNCEOUT-26DEC-27JAN01",
@@ -1193,11 +1271,23 @@
 "tries": 1,
 "via": "/series/KXCISSIECONF"
 },
+"KXCLCPIYOY": {
+"category": "Economics",
+"example": "KXCLCPIYOY-27JAN08-T4.7",
+"tries": 1,
+"via": "/series/KXCLCPIYOY"
+},
 "KXCLESNOWM": {
 "category": "Climate and Weather",
 "example": "KXCLESNOWM-27JAN-4",
 "tries": 1,
 "via": "/series/KXCLESNOWM"
+},
+"KXCLGDPYOY": {
+"category": "Economics",
+"example": "KXCLGDPYOY-27MAR18-T-0.8",
+"tries": 1,
+"via": "/series/KXCLGDPYOY"
 },
 "KXCLTHOME": {
 "category": "Financials",
@@ -1210,6 +1300,12 @@
 "example": "KXCLTSNOWM-26DEC-6",
 "tries": 1,
 "via": "/series/KXCLTSNOWM"
+},
+"KXCLUNEMP": {
+"category": "Economics",
+"example": "KXCLUNEMP-27JAN29-T9.9",
+"tries": 1,
+"via": "/series/KXCLUNEMP"
 },
 "KXCMHSNOWM": {
 "category": "Climate and Weather",
@@ -1360,6 +1456,12 @@
 "example": "KXCOPREV-26Q4-19000M",
 "tries": 1,
 "via": "/series/KXCOPREV"
+},
+"KXCORETAIL": {
+"category": "Economics",
+"example": "KXCORETAIL-27JAN22-T10.0",
+"tries": 1,
+"via": "/series/KXCORETAIL"
 },
 "KXCORPUSCHRISTIMAYOR": {
 "category": "Elections",
@@ -1583,6 +1685,12 @@
 "tries": 1,
 "via": "/series/KXDENHOME"
 },
+"KXDENSNOWWIN": {
+"category": "Climate and Weather",
+"example": "KXDENSNOWWIN-01JAN27-31MAR27-5",
+"tries": 1,
+"via": "/series/KXDENSNOWWIN"
+},
 "KXDESTATEHOME": {
 "category": "Financials",
 "example": "KXDESTATEHOME-31DEC26-GT403500",
@@ -1685,6 +1793,12 @@
 "tries": 1,
 "via": "/series/KXDOJSUEDASH"
 },
+"KXDOJSUENVDA": {
+"category": "Politics",
+"example": "KXDOJSUENVDA-28JAN01",
+"tries": 1,
+"via": "/series/KXDOJSUENVDA"
+},
 "KXDOMINICAPARLI": {
 "category": "Elections",
 "example": "KXDOMINICAPARLI-26DEC16-UWP",
@@ -1709,6 +1823,12 @@
 "tries": 1,
 "via": "/series/KXDPRESDELEGATE"
 },
+"KXDPZEARN": {
+"category": "Companies",
+"example": "KXDPZEARN-Q42026-05MAR27",
+"tries": 1,
+"via": "/series/KXDPZEARN"
+},
 "KXDROUGHTAUS": {
 "category": "Climate and Weather",
 "example": "KXDROUGHTAUS-01JUN27-31AUG27-D1",
@@ -1720,6 +1840,18 @@
 "example": "KXDROUGHTCORN-01JUN27-31AUG27-D3-NE",
 "tries": 1,
 "via": "/series/KXDROUGHTCORN"
+},
+"KXDROUGHTGA": {
+"category": "Climate and Weather",
+"example": "KXDROUGHTGA-01JUL27-30SEP27-D3",
+"tries": 1,
+"via": "/series/KXDROUGHTGA"
+},
+"KXDROUGHTIA": {
+"category": "Climate and Weather",
+"example": "KXDROUGHTIA-01JUN27-31AUG27-NONE",
+"tries": 1,
+"via": "/series/KXDROUGHTIA"
 },
 "KXDROUGHTKS": {
 "category": "Climate and Weather",
@@ -2825,6 +2957,12 @@
 "tries": 1,
 "via": "/series/KXGOODREADS"
 },
+"KXGOOGAGI": {
+"category": "Science and Technology",
+"example": "KXGOOGAGI-GOOGLE-01JAN28",
+"tries": 1,
+"via": "/series/KXGOOGAGI"
+},
 "KXGOOGLCLOUDREV": {
 "category": "Companies",
 "example": "KXGOOGLCLOUDREV-26Q4-35900M",
@@ -3029,6 +3167,12 @@
 "tries": 1,
 "via": "/series/KXGTA7RELEASEDATE"
 },
+"KXH5N1MEX": {
+"category": "Science and Technology",
+"example": "KXH5N1MEX-01JAN28-MEX",
+"tries": 1,
+"via": "/series/KXH5N1MEX"
+},
 "KXHANREINSTATE": {
 "category": "Politics",
 "example": "KXHANREINSTATE-28JAN01",
@@ -3052,6 +3196,12 @@
 "example": "KXHDDCVG-KCVG-01OCT26-31DEC26-T1400",
 "tries": 1,
 "via": "/markets/KXHDDCVG-KCVG-01OCT26-31DEC26-T1400 -> /events/KXHDDCVG-KCVG-01OCT26-31DEC26"
+},
+"KXHDDMSP": {
+"category": "Climate and Weather",
+"example": "KXHDDMSP-01JAN27-31JAN27-L1275",
+"tries": 1,
+"via": "/series/KXHDDMSP"
 },
 "KXHDDORD": {
 "category": "Climate and Weather",
@@ -3172,6 +3322,12 @@
 "example": "KXHIGHTORL-26DEC16-T55",
 "tries": 1,
 "via": "/series/KXHIGHTORL"
+},
+"KXHIGHTTPA": {
+"category": "Climate and Weather",
+"example": "KXHIGHTTPA-26DEC31-T63",
+"tries": 1,
+"via": "/series/KXHIGHTTPA"
 },
 "KXHISTATEHOME": {
 "category": "Financials",
@@ -3545,6 +3701,12 @@
 "tries": 1,
 "via": "/series/KXILSTATEHOME"
 },
+"KXILTOURIST": {
+"category": "Economics",
+"example": "KXILTOURIST-27JAN06-T145000",
+"tries": 1,
+"via": "/series/KXILTOURIST"
+},
 "KXIMPEACHANYONE": {
 "category": "Politics",
 "example": "KXIMPEACHANYONE-28-JAN01",
@@ -3749,6 +3911,12 @@
 "tries": 1,
 "via": "/series/KXISRCABINETLEAVE"
 },
+"KXISRDRAFTBASICLAW": {
+"category": "Politics",
+"example": "KXISRDRAFTBASICLAW-28JAN01-27APR01",
+"tries": 1,
+"via": "/series/KXISRDRAFTBASICLAW"
+},
 "KXISRGOVJOIN": {
 "category": "Politics",
 "example": "KXISRGOVJOIN-27FEB13-RAAM",
@@ -3929,6 +4097,12 @@
 "tries": 1,
 "via": "/series/KXKMXA"
 },
+"KXKOREV": {
+"category": "Financials",
+"example": "KXKOREV-26Q4-11350M",
+"tries": 1,
+"via": "/series/KXKOREV"
+},
 "KXKRCPIYOY": {
 "category": "Economics",
 "example": "KXKRCPIYOY-26DEC30-T2.6",
@@ -4054,6 +4228,12 @@
 "example": "KXLESOTHOPARLI-28FEB17-ABC",
 "tries": 1,
 "via": "/series/KXLESOTHOPARLI"
+},
+"KXLEVIEARN": {
+"category": "Companies",
+"example": "KXLEVIEARN-Q42026-12FEB27",
+"tries": 1,
+"via": "/series/KXLEVIEARN"
 },
 "KXLICENSECRESCENT": {
 "category": "Politics",
@@ -4258,6 +4438,12 @@
 "example": "KXLOWTORL-26DEC16-T37",
 "tries": 1,
 "via": "/series/KXLOWTORL"
+},
+"KXLOWTTPA": {
+"category": "Climate and Weather",
+"example": "KXLOWTTPA-26DEC31-B41.5",
+"tries": 1,
+"via": "/series/KXLOWTTPA"
 },
 "KXLRCXREV": {
 "category": "Financials",
@@ -4534,6 +4720,12 @@
 "example": "KXMEXICODEPUTIES2ND-27-2-PAN",
 "tries": 1,
 "via": "/series/KXMEXICODEPUTIES2ND"
+},
+"KXMEXICODROUGHT": {
+"category": "Climate and Weather",
+"example": "KXMEXICODROUGHT-31JAN27-B5",
+"tries": 1,
+"via": "/series/KXMEXICODROUGHT"
 },
 "KXMEXMINWAGE": {
 "category": "Politics",
@@ -4883,6 +5075,12 @@
 "tries": 1,
 "via": "/series/KXMYCPIYOY"
 },
+"KXMYUNEMP": {
+"category": "Economics",
+"example": "KXMYUNEMP-27JAN10-T2.9",
+"tries": 1,
+"via": "/series/KXMYUNEMP"
+},
 "KXNAMSRUBENSMONO": {
 "category": "Health",
 "example": "KXNAMSRUBENSMONO-31MAR27-YES",
@@ -4961,6 +5159,12 @@
 "tries": 1,
 "via": "/historical/markets/KXNBAMENTION-KXNBARISINGSTARS-26-AIRB -> /events/KXNBAMENTION-KXNBARISINGSTARS-26"
 },
+"KXNBAMERCHEXACT": {
+"category": "Sports",
+"example": "KXNBAMERCHEXACT-2627R1-CHA",
+"tries": 1,
+"via": "/series/KXNBAMERCHEXACT"
+},
 "KXNBANEXTCOACH": {
 "category": "Sports",
 "example": "KXNBANEXTCOACH-26SAC-TTHI",
@@ -4978,6 +5182,12 @@
 "example": "KXNBAPTSDAYLEADER-26DEC25-OKCSGILGEOUSALEXANDER2",
 "tries": 1,
 "via": "/series/KXNBAPTSDAYLEADER"
+},
+"KXNBASLAMDUNKQUAL": {
+"category": "Sports",
+"example": "KXNBASLAMDUNKQUAL-27-VEDGECOMBE77",
+"tries": 1,
+"via": "/series/KXNBASLAMDUNKQUAL"
 },
 "KXNBATOPDRAFT": {
 "category": "Sports",
@@ -5447,6 +5657,18 @@
 "tries": 1,
 "via": "/series/KXNETANYAHURETURN"
 },
+"KXNETFLIXHKMOVIE": {
+"category": "Entertainment",
+"example": "KXNETFLIXHKMOVIE-27JAN03-MIS",
+"tries": 1,
+"via": "/series/KXNETFLIXHKMOVIE"
+},
+"KXNETFLIXHKSHOW": {
+"category": "Entertainment",
+"example": "KXNETFLIXHKSHOW-27JAN03-EMI",
+"tries": 1,
+"via": "/series/KXNETFLIXHKSHOW"
+},
 "KXNETFLIXMXMOVIE": {
 "category": "Entertainment",
 "example": "KXNETFLIXMXMOVIE-26DEC27-BAD",
@@ -5567,6 +5789,12 @@
 "tries": 1,
 "via": "/series/KXNFLWCSATURDAY"
 },
+"KXNFLWCSB": {
+"category": "Sports",
+"example": "KXNFLWCSB-27-Y",
+"tries": 1,
+"via": "/series/KXNFLWCSB"
+},
 "KXNFLXGUIDREV": {
 "category": "Companies",
 "example": "KXNFLXGUIDREV-Q1FY27-T13P46B",
@@ -5590,6 +5818,12 @@
 "example": "KXNGASMAX-B-25DEC29-P5",
 "tries": 1,
 "via": "/historical/markets/KXNGASMAX-B-25DEC29-P5 -> /events/KXNGASMAX-B-25DEC29"
+},
+"KXNGFOODCPIYOY": {
+"category": "Economics",
+"example": "KXNGFOODCPIYOY-27JAN15-T20.0",
+"tries": 1,
+"via": "/series/KXNGFOODCPIYOY"
 },
 "KXNGPRES1R2ND": {
 "category": "Elections",
@@ -5879,6 +6113,12 @@
 "tries": 1,
 "via": "/series/KXONEILLCONF"
 },
+"KXOPENAICTRYADD": {
+"category": "Science and Technology",
+"example": "KXOPENAICTRYADD-01JAN28-ADD-CUB",
+"tries": 1,
+"via": "/series/KXOPENAICTRYADD"
+},
 "KXORCLEPS": {
 "category": "Financials",
 "example": "KXORCLEPS-27Q2-140",
@@ -6022,6 +6262,12 @@
 "example": "KXPHILIPPINESVP-28MAY08-ACAY",
 "tries": 1,
 "via": "/series/KXPHILIPPINESVP"
+},
+"KXPHILSNOWWIN": {
+"category": "Climate and Weather",
+"example": "KXPHILSNOWWIN-01JAN27-31MAR27-35",
+"tries": 1,
+"via": "/series/KXPHILSNOWWIN"
 },
 "KXPHREMIT": {
 "category": "Economics",
@@ -6995,6 +7241,12 @@
 "tries": 1,
 "via": "/series/KXSDSTATEHOME"
 },
+"KXSEASNOWWIN": {
+"category": "Climate and Weather",
+"example": "KXSEASNOWWIN-01JAN27-31MAR27-10",
+"tries": 1,
+"via": "/series/KXSEASNOWWIN"
+},
 "KXSEKIOUT": {
 "category": "Politics",
 "example": "KXSEKIOUT-26DEC-27MAR01",
@@ -7601,6 +7853,12 @@
 "tries": 1,
 "via": "/series/KXSNOWXMASEVE"
 },
+"KXSOBASEBALLQUAL": {
+"category": "Sports",
+"example": "KXSOBASEBALLQUAL-28-TPE",
+"tries": 1,
+"via": "/series/KXSOBASEBALLQUAL"
+},
 "KXSOBBALLQUAL": {
 "category": "Sports",
 "example": "KXSOBBALLQUAL-28W-MLI",
@@ -7769,6 +8027,12 @@
 "tries": 1,
 "via": "/series/KXSPAINVOXMIN"
 },
+"KXSPCXAGI": {
+"category": "Science and Technology",
+"example": "KXSPCXAGI-SPACEX-01JAN28",
+"tries": 1,
+"via": "/series/KXSPCXAGI"
+},
 "KXSPCXEARN": {
 "category": "Companies",
 "example": "KXSPCXEARN-Q42026-05MAR27",
@@ -7810,6 +8074,12 @@
 "example": "KXSTATELEGMS-26DEC01MSH070U-JLOT",
 "tries": 1,
 "via": "/series/KXSTATELEGMS"
+},
+"KXSTATELEGSPECIALMOV": {
+"category": "Elections",
+"example": "KXSTATELEGSPECIALMOV-27FEB02TXH093UD-D-P1",
+"tries": 1,
+"via": "/series/KXSTATELEGSPECIALMOV"
 },
 "KXSTATEOFFICERACE-NCLABOR": {
 "category": "Elections",
@@ -7882,6 +8152,12 @@
 "example": "KXSURVPRICELAW-28JAN01",
 "tries": 1,
 "via": "/series/KXSURVPRICELAW"
+},
+"KXSURVPRICESTATES": {
+"category": "Politics",
+"example": "KXSURVPRICESTATES-28-VA",
+"tries": 1,
+"via": "/series/KXSURVPRICESTATES"
 },
 "KXSWISSFEBREF": {
 "category": "Elections",
@@ -7960,6 +8236,12 @@
 "example": "KXTESLAFSDEU-27-27JAN01",
 "tries": 1,
 "via": "/series/KXTESLAFSDEU"
+},
+"KXTGTEARN": {
+"category": "Companies",
+"example": "KXTGTEARN-Q42026-19MAR27",
+"tries": 1,
+"via": "/series/KXTGTEARN"
 },
 "KXTHANDRINGQVISTOUT": {
 "category": "Politics",
@@ -8050,6 +8332,12 @@
 "example": "KXTNSTATEHOME-31DEC26-GT330000",
 "tries": 1,
 "via": "/series/KXTNSTATEHOME"
+},
+"KXTOLEARN": {
+"category": "Companies",
+"example": "KXTOLEARN-Q12027-26FEB27",
+"tries": 1,
+"via": "/series/KXTOLEARN"
 },
 "KXTONMINMON-TON": {
 "category": "Crypto",
@@ -8237,6 +8525,12 @@
 "tries": 1,
 "via": "/series/KXTRUMPPOPE"
 },
+"KXTRUMPVETONEXT": {
+"category": "Politics",
+"example": "KXTRUMPVETONEXT-27-27FEB01",
+"tries": 1,
+"via": "/series/KXTRUMPVETONEXT"
+},
 "KXTRUMPVISITBEDMINSTER": {
 "category": "Politics",
 "example": "KXTRUMPVISITBEDMINSTER-26DEC-JAN01",
@@ -8357,6 +8651,12 @@
 "tries": 1,
 "via": "/series/KXTXHINOJOSAHEMP"
 },
+"KXTXICEREVOKE": {
+"category": "Politics",
+"example": "KXTXICEREVOKE-26DEC-27APR01",
+"tries": 1,
+"via": "/series/KXTXICEREVOKE"
+},
 "KXTXLONESTAR": {
 "category": "Politics",
 "example": "KXTXLONESTAR-27JUL01",
@@ -8470,6 +8770,12 @@
 "example": "KXURBNCCD-30NOV26-T1",
 "tries": 1,
 "via": "/series/KXURBNCCD"
+},
+"KXURBNEARN": {
+"category": "Companies",
+"example": "KXURBNEARN-Q42027-26FEB27",
+"tries": 1,
+"via": "/series/KXURBNEARN"
 },
 "KXUSAHOME": {
 "category": "Financials",
@@ -8914,6 +9220,12 @@
 "example": "KXVTSTATEHOME-31DEC26-GT381000",
 "tries": 1,
 "via": "/series/KXVTSTATEHOME"
+},
+"KXVZEARN": {
+"category": "Companies",
+"example": "KXVZEARN-Q42026-29JAN27",
+"tries": 1,
+"via": "/series/KXVZEARN"
 },
 "KXWALTZANNOUNCEOUT": {
 "category": "Politics",
@@ -9382,5 +9694,11 @@
 "example": "KXZINIANNOUNCEOUT-26DEC-27APR01",
 "tries": 1,
 "via": "/series/KXZINIANNOUNCEOUT"
+},
+"KXZMEARN": {
+"category": "Companies",
+"example": "KXZMEARN-Q42027-12MAR27",
+"tries": 1,
+"via": "/series/KXZMEARN"
 }
 }
